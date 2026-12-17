@@ -75,6 +75,7 @@ We grew TotalSegmentator by one margin, by separate axial, cranial and caudal ma
 For dose, we optimized a seven-beam photon intensity-modulated plan (60\,Gy in 20 fractions, pyRadPlan 0.9.0) on TotalSegmentator plus 7\,mm in \Ndose{} patients with a rectum contour.
 This tests what the clinical contour receives from a model-based plan, not a clinical plan.
 We report D98\%, the near-minimum dose to the clinical prostate; 57\,Gy is 95\% of the prescription.
+Code: \url{https://github.com/kondratevakate/open-contour}.
 
 \section{Results}
 \textbf{Agreement:} the three models agreed better with each other (Dice \DiceBetweenOpen{}) than with the clinical contour (\DiceDoctorOpen{}; \DiceNormal{} in \NdiceNormal{} patients labeled normal, \DiceVariant{} in \NdiceVariant{} with variants).
