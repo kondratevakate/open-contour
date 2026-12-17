@@ -1,0 +1,16 @@
+{
+ "example_case": "Prostate-AEC-093",
+ "n_with_prostate": 130,
+ "example_ratio": 2.06,
+ "example_dice": 0.65,
+ "example_up_mm": 10.0,
+ "example_down_mm": 16.0,
+ "example_d98_gy": 26.653280702127045,
+ "example_share_57_pct": 87.61877545188254,
+ "example_marker_voxels": 50,
+ "example_marker_voxels_at_57": 50,
+ "n_dose": 123,
+ "n_hypertrophy_in_dose": 48,
+ "n_marker_patients": 111,
+ "n_marker_objects": 321
+}

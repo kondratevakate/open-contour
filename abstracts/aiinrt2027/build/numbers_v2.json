@@ -1,0 +1,88 @@
+{
+ "n_prostate": 130,
+ "n_dose": 123,
+ "dice_doctor_vs_open_models_medians": [
+  0.6553859075055544,
+  0.6638110456138466,
+  0.6902944630758472
+ ],
+ "dice_between_open_models_medians": [
+  0.8347542781584504,
+  0.8732191363157603,
+  0.8160320004145727
+ ],
+ "dice_doctor_vs_voxtell_median": 0.8497176238705789,
+ "volume_ratio_clinical_over_ts": [
+  1.9717577652279146,
+  1.6660397806961622,
+  2.2592929174484055
+ ],
+ "up_mm": [
+  10.0,
+  6.0,
+  14.75,
+  -4.0,
+  37.0
+ ],
+ "down_mm": [
+  8.0,
+  4.0,
+  12.0,
+  -9.0,
+  24.0
+ ],
+ "in_plane_surface_mm_median": 3.33875,
+ "doctor_top_above_cads_gland_mm": 8.0,
+ "doctor_top_below_cads_gland_plus_sv_mm": 12.0,
+ "uniform_margin_best": {
+  "mm": 4,
+  "median_dice": 0.768,
+  "q1": 0.703,
+  "q3": 0.812
+ },
+ "direction_margin_best": {
+  "rule": "1,9,6",
+  "median_q1_q3": [
+   0.79,
+   0.736,
+   0.836
+  ]
+ },
+ "direction_margin_oracle": [
+  0.841,
+  0.797,
+  0.868
+ ],
+ "spearman_ts_volume_vs_up": [
+  0.44473297710027904,
+  1.1515239289537384e-07
+ ],
+ "up_mm_hypertrophy_vs_rest": [
+  12.0,
+  8.0,
+  49,
+  3.226881602645217e-05
+ ],
+ "d98_gy": [
+  41.80367279803411,
+  26.36182509652886,
+  51.14272138643372,
+  2.690080481040731,
+  59.94578437247718
+ ],
+ "d98_gy_median_ci": [
+  37.441189803616304,
+  44.377092500922245
+ ],
+ "n_d98_at_or_above_57": 7,
+ "share_at_or_above_57_pct": [
+  87.68616055212496,
+  81.06494271766684,
+  93.20902687537051
+ ],
+ "spearman_up_vs_share_57": [
+  -0.7183550883294202,
+  8.537997605264733e-21
+ ],
+ "max_abs_rho_body_or_muscle_vs_up": 0.133
+}

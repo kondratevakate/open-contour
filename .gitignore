@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# Never commit data: images, contours, doses, embeddings and model weights live in C:\Projects\data
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.mhd
+*.dcm
+*.npz
+*.npy
+*.pkl
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.h5
+*.zip
+*.tar
+*.tar.gz
+data/
+results/
+embeddings/
+
+# Patient-derived renders (slices, overlays, retrieval panels) stay out of git
+*.png
+*.jpg
+# Exception: number-only paper figures, checked by eye (no images of patients)
+!paper/figures/*.png
+
+# Trackio: local database stays local, the exported logbook mirror is committed
+.trackio/*.db
+.venv-ts/
+
+# LaTeX build by-products
+*.aux
+*.log
+*.out
+*.synctex.gz
+# Aggregate abstract figure is allowed (no patient images)
+!abstracts/aiinrt2027/build/figure1.png

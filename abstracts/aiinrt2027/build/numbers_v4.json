@@ -1,0 +1,96 @@
+{
+ "markers": {
+  "n_patients": 111,
+  "n_objects": 321,
+  "pooled_share_inside": {
+   "clinical": 0.9813084112149533,
+   "totalsegmentator": 0.6448598130841121,
+   "vista3d": 0.6230529595015576,
+   "voxtell": 0.9439252336448598
+  },
+  "patients_with_all_inside": {
+   "clinical": 107,
+   "totalsegmentator": 45,
+   "vista3d": 39,
+   "voxtell": 97
+  },
+  "ts_missed_objects": 114,
+  "ts_missed_distance_mm_median_q1_q3": [
+   2.965,
+   2.0,
+   5.04
+  ]
+ },
+ "dose": {
+  "n": 123,
+  "spearman_model_volume_vs_share57": [
+   -0.13127150434070736,
+   0.14781932359776218
+  ],
+  "spearman_body_area_vs_share57": [
+   0.06909505406725981,
+   0.44762220336537517
+  ],
+  "spearman_muscle_area_vs_share57": [
+   0.04088081748928064,
+   0.6534687003625301
+  ],
+  "d98_hypertrophy_vs_rest_median": [
+   42.36283973927726,
+   41.760908226718804
+  ],
+  "n_hypertrophy": 48
+ },
+ "vesicles": {
+  "sv_ml": {
+   "n": 130,
+   "min": 0.2,
+   "q1": 7.6,
+   "median": 11.35,
+   "q3": 14.75,
+   "max": 24.0
+  },
+  "sv_share_inside_clinical": {
+   "n": 129,
+   "min": 0.0,
+   "q1": 0.075,
+   "median": 0.155,
+   "q3": 0.314,
+   "max": 0.983
+  },
+  "sv_length_mm": {
+   "n": 129,
+   "min": 18.3,
+   "q1": 30.3,
+   "median": 34.3,
+   "q3": 39.0,
+   "max": 48.2
+  },
+  "sv_covered_length_mm": {
+   "n": 129,
+   "min": 0.0,
+   "q1": 7.1,
+   "median": 13.3,
+   "q3": 19.6,
+   "max": 44.1
+  }
+ },
+ "rule_on_cads": {
+  "gland_only": 0.665,
+  "presets": {
+   "rtog_10mm": 0.677,
+   "estro_intermediate": 0.754,
+   "estro_high": 0.731
+  },
+  "best": {
+   "rule": "0,5",
+   "n": 129,
+   "min": 0.225,
+   "q1": 0.708,
+   "median": 0.765,
+   "q3": 0.799,
+   "max": 0.871
+  },
+  "oracle_median": 0.785
+ }
+}

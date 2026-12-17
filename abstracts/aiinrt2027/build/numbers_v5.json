@@ -1,0 +1,45 @@
+{
+ "ts_missed": 114,
+ "ts_missed_within_5mm_share": 0.7456140350877193,
+ "ts_grown5_markers_share": 0.9096573208722741,
+ "ts_grown5_volume_ratio": 1.02,
+ "ts_closed_share": 0.6635514018691588,
+ "vista_closed_share": 0.7632398753894081,
+ "rule_ts_estro": 0.716,
+ "rim_only_cads": 0.761,
+ "n_normal": 14,
+ "n_variant": 104,
+ "d98_normal": 52.282254174550395,
+ "d98_variant": 40.95912501444171,
+ "rho_up_d98": -0.6883164689231247,
+ "dice_normal": [
+  0.7523743159652954,
+  0.7679722168156848,
+  0.7675216192707821
+ ],
+ "dice_variant": [
+  0.648313283418861,
+  0.6511265948782916,
+  0.6876252889098374
+ ],
+ "n_dice_normal": 18,
+ "n_dice_variant": 107,
+ "up_median": 10.0,
+ "down_median": 8.0,
+ "share57_median": 87.68616055212496,
+ "control_d98_median": 59.92056293920855,
+ "control_d98_min": 59.30297429476781,
+ "n_control": 123,
+ "cv_one_margin": {
+  "n": 130,
+  "mean": 0.755571568038591,
+  "min": 0.7492277898227544,
+  "max": 0.7677370456765802
+ },
+ "cv_separate_margins": {
+  "n": 130,
+  "mean": 0.786965899821931,
+  "min": 0.7784015192406339,
+  "max": 0.7917124842674301
+ }
+}
